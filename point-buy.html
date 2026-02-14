@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Point Buy Generator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Spectral:wght@500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .result-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .stat-array-card {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 8px;
+            padding: 1rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .stat-value {
+            font-family: 'Spectral', serif;
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--color-accent, #eebf6d);
+        }
+
+        .stat-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: rgba(255, 255, 255, 0.5);
+            margin-top: 0.25rem;
+            text-align: center;
+        }
+
+        .stat-block {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .form__group {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .form__field {
+            margin-bottom: 1.5rem;
+        }
+
+        .form__field label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+        }
+
+        .input {
+            width: 100%;
+            padding: 0.75rem;
+            background: rgba(0, 0, 0, 0.2);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 4px;
+            color: inherit;
+            font-family: inherit;
+        }
+    </style>
+</head>
+
+<body class="page page--lightning">
+    <div class="app">
+        <div class="app__background" aria-hidden="true"></div>
+
+        <nav class="site-nav" aria-label="Eberron tools navigation">
+            <a class="site-nav__brand" href="index.html">Eberron Tools</a>
+            <div class="site-nav__links">
+                <a class="site-nav__link" href="lightning-rail.html">Lightning Rail Planner</a>
+                <a class="site-nav__link" href="adventures.html">Adventure Index</a>
+                <a class="site-nav__link site-nav__link--current" href="point-buy.html">Point Buy Generator</a>
+            </div>
+        </nav>
+
+        <header class="hero">
+            <div class="hero__eyebrow">Ability Score Generator</div>
+            <h1 class="hero__title">Point Buy Array Generator</h1>
+            <p class="hero__subtitle">Generate balanced ability score arrays that strictly adhere to Point Buy rules.
+                Perfect for quick NPC creation or checking valid player stats.</p>
+            <div class="hero__badges">
+                <span class="badge">Standard 5e Rules</span>
+                <span class="badge">Customizable Pool</span>
+                <span class="badge">Instant Generation</span>
+            </div>
+        </header>
+
+        <main class="layout">
+            <section class="panel panel--form" aria-labelledby="planner-heading">
+                <div class="panel__header">
+                    <h2 id="planner-heading">Configuration</h2>
+                    <p>Customize the point buy rules for your generation.</p>
+                </div>
+                <form id="generator-form" class="form">
+                    <div class="form__field">
+                        <label for="point-pool">Point Pool</label>
+                        <input type="number" id="point-pool" name="point-pool" value="30" min="10" max="60"
+                            class="input">
+                        <p class="form__help">Standard 5e is 27. Default here is 30.</p>
+                    </div>
+
+                    <div class="form__group">
+                        <div class="form__field">
+                            <label for="min-score">Min Score</label>
+                            <input type="number" id="min-score" name="min-score" value="8" min="3" max="18"
+                                class="input">
+                        </div>
+                        <div class="form__field">
+                            <label for="max-score">Max Score</label>
+                            <input type="number" id="max-score" name="max-score" value="15" min="3" max="18"
+                                class="input">
+                        </div>
+                    </div>
+
+                    <div class="form__field">
+                        <label for="num-arrays">Number of Arrays</label>
+                        <input type="number" id="num-arrays" name="num-arrays" value="10" min="1" max="100"
+                            class="input">
+                    </div>
+
+                    <button type="submit" class="button">
+                        <span>Generate Arrays</span>
+                    </button>
+                </form>
+            </section>
+
+            <section class="panel panel--results" aria-labelledby="results-heading" aria-live="polite"
+                aria-atomic="true">
+                <div class="panel__header">
+                    <h2 id="results-heading">Generated Arrays</h2>
+                    <p>Results update instantly.</p>
+                </div>
+                <div id="results-container" class="result">
+                    <div class="empty-state">
+                        <h3>Ready to generate</h3>
+                        <p>Configure your settings and click generate to see valid stat arrays.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="js/point-buy.js" defer></script>
+</body>
+
+</html>

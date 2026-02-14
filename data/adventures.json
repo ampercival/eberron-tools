@@ -1,0 +1,3715 @@
+{
+  "adventures": [
+    {
+      "title": "Against the Lightning",
+      "level": 5,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Will Doyle",
+      "storyline": "Embers of the Last War series"
+    },
+    {
+      "title": "Apocalypse Gnoll",
+      "level": 4,
+      "location": "The Shadow Marches",
+      "edition": "5e",
+      "writer": "Tyler Leonhardt",
+      "storyline": "Tales of the Dark Lanterns series"
+    },
+    {
+      "title": "Are You Down with Dhakaani?",
+      "level": "Any Level",
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Alan Patrick",
+      "storyline": "Possession is Nine-Tenths series"
+    },
+    {
+      "title": "The Arterial Manse",
+      "level": 8,
+      "location": "The Demon Wastes",
+      "edition": "5e",
+      "writer": "Stuart Broz",
+      "storyline": "None"
+    },
+    {
+      "title": "Asati Tumble",
+      "level": 10,
+      "location": "Fernia",
+      "edition": "5e",
+      "writer": "Samantha Flynn",
+      "storyline": "None"
+    },
+    {
+      "title": "Assistants Urgently Needed!",
+      "level": 3,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Christian Eichhorn",
+      "storyline": "None"
+    },
+    {
+      "title": "At Death's Door",
+      "level": 6,
+      "location": "The Demon Wastes",
+      "edition": "5e",
+      "writer": "Patrick Dunning",
+      "storyline": "Convergence Manifesto series"
+    },
+    {
+      "title": "The Aundairian Job",
+      "level": 5,
+      "location": "Aundair",
+      "edition": "3e",
+      "writer": "Craig Shackleton",
+      "storyline": "None"
+    },
+    {
+      "title": "Back to the Mud",
+      "level": 19,
+      "location": "The Mournland",
+      "edition": "5e",
+      "writer": "Andy Dempz",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "Baerand's Way",
+      "level": "Unknown",
+      "location": "unknown",
+      "edition": "5e",
+      "writer": "Griffin Fredette",
+      "storyline": "None"
+    },
+    {
+      "title": "Ban'Na",
+      "level": 2,
+      "location": "Valenar",
+      "edition": "5e",
+      "writer": "Jarrod Taylor",
+      "storyline": "None"
+    },
+    {
+      "title": "The Banners of Breland",
+      "level": 8,
+      "location": "The Mournland",
+      "edition": "5e",
+      "writer": "Ferret Foundry",
+      "storyline": "None"
+    },
+    {
+      "title": "Barreling Forward",
+      "level": 4,
+      "location": "Lightning Rail",
+      "edition": "5e",
+      "writer": "Carl Nelson",
+      "storyline": "None"
+    },
+    {
+      "title": "Barrow Bound",
+      "level": 8,
+      "location": "Zilargo",
+      "edition": "5e",
+      "writer": "Cameron Day",
+      "storyline": "None"
+    },
+    {
+      "title": "Beyond Grief",
+      "level": "Unknown",
+      "location": [
+        "Darguun",
+        "Droaam"
+      ],
+      "edition": "5e",
+      "writer": "Jackson Adams",
+      "storyline": "None"
+    },
+    {
+      "title": "Big Trouble in Little Karrnath",
+      "level": 3,
+      "location": "Thrane",
+      "edition": "5e",
+      "writer": "Gregory Hallenbeck",
+      "storyline": "Momento Mori trilogy"
+    },
+    {
+      "title": "Big Trouble in Little Seaside",
+      "level": 8,
+      "location": "The Mournland",
+      "edition": "5e",
+      "writer": "Bum Lee",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "Blackwater Redux",
+      "level": 1,
+      "location": "The Shadow Marches",
+      "edition": "5e",
+      "writer": "Christian Eichhorn",
+      "storyline": "None"
+    },
+    {
+      "title": "Blades of Terror",
+      "level": 7,
+      "location": [
+        "Breland",
+        "Airship"
+      ],
+      "edition": "5e",
+      "writer": "Lysa Chen",
+      "storyline": "Embers of the Last War series"
+    },
+    {
+      "title": "Blind Man's Hunt",
+      "level": 4,
+      "location": "Thrane",
+      "edition": "3e",
+      "writer": "David LoTempio",
+      "storyline": "Mark of Heroes series"
+    },
+    {
+      "title": "Blood in the Wine",
+      "level": 5,
+      "location": "Aundair",
+      "edition": "5e",
+      "writer": "Luke Robinson",
+      "storyline": "None"
+    },
+    {
+      "title": "Boneyard Brewery",
+      "level": 1,
+      "location": "Breland - Salvation",
+      "edition": "5e",
+      "writer": "Bum Lee",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "Boromar Ball",
+      "level": 2,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Bill Benham",
+      "storyline": "Embers of the Last War series"
+    },
+    {
+      "title": "Brave Soldiers",
+      "level": 4,
+      "location": "Xen'drik ' Stormreach",
+      "edition": "3e",
+      "writer": "August Hahn",
+      "storyline": "Covenant of Light series"
+    },
+    {
+      "title": "The Breath of Dragons",
+      "level": 5,
+      "location": "Q'barra",
+      "edition": "5e",
+      "writer": "Marco Michelutto",
+      "storyline": "Shard Wars series"
+    },
+    {
+      "title": "Broken Stone",
+      "level": 9,
+      "location": "The Demon Wastes",
+      "edition": "5e",
+      "writer": "Ginny Loveday",
+      "storyline": "None"
+    },
+    {
+      "title": "Burning Keep",
+      "level": 9,
+      "location": "The Demon Wastes",
+      "edition": "5e",
+      "writer": "Alan Tucker",
+      "storyline": "None"
+    },
+    {
+      "title": "Cairn of Stone Hearts",
+      "level": 6,
+      "location": "Xen'drik",
+      "edition": "3e",
+      "writer": "August Hahn",
+      "storyline": "Xen'drik Expeditions series"
+    },
+    {
+      "title": "The Callestan Clash",
+      "level": 4,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Ashley Warren",
+      "storyline": "None"
+    },
+    {
+      "title": "The Cannith Code",
+      "level": 3,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "James Haeck",
+      "storyline": "Embers of the Last War series"
+    },
+    {
+      "title": "The Cannith Schematica",
+      "level": 3,
+      "location": "The Mournland",
+      "edition": "5e",
+      "writer": "M. T. Black",
+      "storyline": "None"
+    },
+    {
+      "title": "Catacomb of the Fallen",
+      "level": "Unknown",
+      "location": [
+        "Breland",
+        "The Mournland"
+      ],
+      "edition": "5e",
+      "writer": "Mohit Sadhu",
+      "storyline": "None"
+    },
+    {
+      "title": "Celestials Among Us",
+      "level": "Unknown",
+      "location": "Thrane",
+      "edition": "5e",
+      "writer": "John Stancil",
+      "storyline": "None"
+    },
+    {
+      "title": "A Century of Ashes",
+      "level": 5,
+      "location": "Xen'drik",
+      "edition": "5e",
+      "writer": "Bianca Bickford",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "Chamber Made",
+      "level": 10,
+      "location": "Xen'drik",
+      "edition": "3e",
+      "writer": "Shawn Merwin",
+      "storyline": "Crimson Codex series"
+    },
+    {
+      "title": "Chasing Shadows",
+      "level": 1,
+      "location": "Breland",
+      "edition": "5e",
+      "writer": "Paul Benfield",
+      "storyline": "None"
+    },
+    {
+      "title": "Chimes at Midnight",
+      "level": 5,
+      "location": "Breland - Sharn",
+      "edition": "3e",
+      "writer": "Nicolas Logue",
+      "storyline": "Chimes at Midnight trilogy"
+    },
+    {
+      "title": "Choir of Angels",
+      "level": 9,
+      "location": "Xen'drik ' Stormreach",
+      "edition": "3e",
+      "writer": "August Hahn",
+      "storyline": "Covenant of Light series"
+    },
+    {
+      "title": "Chrome on the Range",
+      "level": 13,
+      "location": "The Mournland",
+      "edition": "5e",
+      "writer": "Christopher Bagg",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "City of Blood",
+      "level": 7,
+      "location": "Airship",
+      "edition": "3e",
+      "writer": "Nicolas Logue",
+      "storyline": "None"
+    },
+    {
+      "title": "City of Monsters",
+      "level": 5,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Elven Tower",
+      "storyline": "Sharn trilogy"
+    },
+    {
+      "title": "Cogs on Fire",
+      "level": 0,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Unknown",
+      "storyline": "Broach Poacher Mysteries trilogy"
+    },
+    {
+      "title": "Cold Spell in Frostfell",
+      "level": 5,
+      "location": [
+        "The Frostfell",
+        "Breland - Salvation",
+        "The Mournland"
+      ],
+      "edition": "5e",
+      "writer": "Shawn Merwin",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "Congratulations, You're a Winner!",
+      "level": 8,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Greg Marks",
+      "storyline": "None"
+    },
+    {
+      "title": "The Corruption Under Stormheel",
+      "level": 1,
+      "location": "Thrane",
+      "edition": "5e",
+      "writer": "Ed Possing",
+      "storyline": "None"
+    },
+    {
+      "title": "A Costly Truth",
+      "level": 7,
+      "location": "Airship",
+      "edition": "3e",
+      "writer": [
+        "Michael Barnes",
+        "Rich Marflak"
+      ],
+      "storyline": "Crimson Codex series"
+    },
+    {
+      "title": "Council of Roaches",
+      "level": 3,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Elven Tower",
+      "storyline": "Sharn trilogy"
+    },
+    {
+      "title": "Covenant of the Khybermarked",
+      "level": 1,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": [
+        "Tim Hitchcock",
+        "Jaye Sonia"
+      ],
+      "storyline": "None"
+    },
+    {
+      "title": "A Crimson Carol",
+      "level": 12,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Bum Lee",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "Crisis of Faith",
+      "level": 2,
+      "location": "Airship",
+      "edition": "3e",
+      "writer": "August Hahn",
+      "storyline": "Covenant of Light series"
+    },
+    {
+      "title": "Crypt of Crimson Stars",
+      "level": 7,
+      "location": "The Talenta Plains",
+      "edition": "3e",
+      "writer": "Andy Collins",
+      "storyline": "Shards of Eberron trilogy"
+    },
+    {
+      "title": "The Curious Incident of the Dog in the Night Land",
+      "level": 8,
+      "location": "The Mournland",
+      "edition": "5e",
+      "writer": "Tan Lou Ee",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "Curtain Call",
+      "level": 1,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": [
+        "Robert Adducci",
+        "Wayne Chang"
+      ],
+      "storyline": "Fear Reveals Truth series"
+    },
+    {
+      "title": "Daelkyr & Dragonshards",
+      "level": "Unknown",
+      "location": "Q'barra",
+      "edition": "5e",
+      "writer": "James Chapman",
+      "storyline": "None"
+    },
+    {
+      "title": "Dancing with the Fury",
+      "level": 17,
+      "location": [
+        "Aerenal",
+        "Ravenloft"
+      ],
+      "edition": "5e",
+      "writer": "James Chapman",
+      "storyline": "None"
+    },
+    {
+      "title": "Dark Fugitive",
+      "level": 7,
+      "location": [
+        "Xen'drik",
+        "Airship"
+      ],
+      "edition": "3e",
+      "writer": "August Hahn",
+      "storyline": "Covenant of Light series"
+    },
+    {
+      "title": "Dark Lantern",
+      "level": 4,
+      "location": [
+        "Aundair",
+        "Breland",
+        "Karrnath",
+        "Thrane"
+      ],
+      "edition": "4e",
+      "writer": "Craig Campbell",
+      "storyline": "None"
+    },
+    {
+      "title": "Dark Portents",
+      "level": 13,
+      "location": "Xen'drik",
+      "edition": "3e",
+      "writer": "Greg Marks",
+      "storyline": "Cabal of Shadows series"
+    },
+    {
+      "title": "The Darkest Heart",
+      "level": 9,
+      "location": "Xen'drik",
+      "edition": "3e",
+      "writer": "Gary Affeldt",
+      "storyline": "Cabal of Shadows series"
+    },
+    {
+      "title": "A Darkness from the Stars",
+      "level": 6,
+      "location": "Aundair",
+      "edition": "5e",
+      "writer": "Sadie Lowry",
+      "storyline": "None"
+    },
+    {
+      "title": "The Darkness Within",
+      "level": 5,
+      "location": "The Eldeen Reaches",
+      "edition": "5e",
+      "writer": "Sven Truckenbrodt",
+      "storyline": "Shard Wars series"
+    },
+    {
+      "title": "Dead for a Spell",
+      "level": 7,
+      "location": "Breland - Sharn",
+      "edition": "4e",
+      "writer": [
+        "Scott Fitzgerald Gray",
+        "Christopher Perkins"
+      ],
+      "storyline": "None"
+    },
+    {
+      "title": "The Dead of Night",
+      "level": 11,
+      "location": "Airship",
+      "edition": "3e",
+      "writer": "August Hahn",
+      "storyline": "Xen'drik Expeditions series"
+    },
+    {
+      "title": "Deadly Airship Crash",
+      "level": 5,
+      "location": "The Mournland",
+      "edition": "5e",
+      "writer": "Christian Eichhorn",
+      "storyline": "None"
+    },
+    {
+      "title": "Dear Hunter",
+      "level": 0,
+      "location": "Breland",
+      "edition": "5e",
+      "writer": "Unknown",
+      "storyline": "None"
+    },
+    {
+      "title": "Death in Darguun",
+      "level": 1,
+      "location": "Darguun",
+      "edition": "3e",
+      "writer": [
+        "Kevin Lawson",
+        "David LoTempio",
+        "Rich Marflak",
+        "Shawn Merwin",
+        "Mark Navarre-Jones"
+      ],
+      "storyline": "Mark of Heroes series"
+    },
+    {
+      "title": "The Deathless Skies of Cyre",
+      "level": 10,
+      "location": [
+        "The Mournland",
+        "Ravenloft"
+      ],
+      "edition": "5e",
+      "writer": [
+        "Amber Litke",
+        "Sadie Lowry"
+      ],
+      "storyline": "None"
+    },
+    {
+      "title": "Deep Below Sharn",
+      "level": 4,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Craig Graue",
+      "storyline": "None"
+    },
+    {
+      "title": "Deep Space Vine",
+      "level": 6,
+      "location": "Breland - Salvation",
+      "edition": "5e",
+      "writer": "Christopher Bagg",
+      "storyline": "None"
+    },
+    {
+      "title": "Defense of First Tower",
+      "level": 4,
+      "location": "Breland",
+      "edition": "5e",
+      "writer": "Elven Tower",
+      "storyline": "None"
+    },
+    {
+      "title": "The Delirium Stone",
+      "level": 5,
+      "location": "Breland - Sharn",
+      "edition": "3e",
+      "writer": "Keith Baker",
+      "storyline": "Mark of Heroes series"
+    },
+    {
+      "title": "Departure from Skydock Six",
+      "level": 1,
+      "location": "Ravenloft",
+      "edition": "5e",
+      "writer": "James Haeck",
+      "storyline": "Around Khorvaire in Fifty Days series"
+    },
+    {
+      "title": "Desolate",
+      "level": 1,
+      "location": "The Demon Wastes",
+      "edition": "5e",
+      "writer": "Ed Chivers",
+      "storyline": "None"
+    },
+    {
+      "title": "Desolate Endeavor",
+      "level": 7,
+      "location": "The Demon Wastes",
+      "edition": "3e",
+      "writer": "Chris Lindsay",
+      "storyline": "Mark of Heroes series"
+    },
+    {
+      "title": "Diamond",
+      "level": 3,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Mexican Dice",
+      "storyline": "None"
+    },
+    {
+      "title": "Dino World",
+      "level": 4,
+      "location": "Breland",
+      "edition": "5e",
+      "writer": "Celeste Conowitch",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "Distress Call",
+      "level": 1,
+      "location": "Breland - Salvation",
+      "edition": "5e",
+      "writer": "Bum Lee",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "Divine Inspiration",
+      "level": 1,
+      "location": "Airship",
+      "edition": "3e",
+      "writer": "August Hahn",
+      "storyline": "Covenant of Light series"
+    },
+    {
+      "title": "Divinity Within",
+      "level": 3,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Oliver Clegg",
+      "storyline": "None"
+    },
+    {
+      "title": "The Double-Cross",
+      "level": 3,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Greg Marks",
+      "storyline": "None"
+    },
+    {
+      "title": "Double Immiscibility",
+      "level": 3,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Will Doyle",
+      "storyline": "None"
+    },
+    {
+      "title": "The Dragon Below",
+      "level": 16,
+      "location": "Xen'drik",
+      "edition": "5e",
+      "writer": "Bianca Bickford",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "Dragon Me to Hell",
+      "level": 6,
+      "location": "The Mror Holds",
+      "edition": "5e",
+      "writer": "Tyler Leonhardt",
+      "storyline": "Tales of the Dark Lanterns series"
+    },
+    {
+      "title": "Dragonmark of the Dwarves",
+      "level": 3,
+      "location": "The Mror Holds",
+      "edition": "5e",
+      "writer": "James Haeck",
+      "storyline": "Around Khorvaire in Fifty Days series"
+    },
+    {
+      "title": "Dragonshard Sundown",
+      "level": 4,
+      "location": "Lightning Rail",
+      "edition": "5e",
+      "writer": "Alex Clippinger",
+      "storyline": "None"
+    },
+    {
+      "title": "Dragonshards Shipment",
+      "level": 4,
+      "location": "Breland",
+      "edition": "5e",
+      "writer": "Elven Tower",
+      "storyline": "None"
+    },
+    {
+      "title": "The Dread Machine of Rokxek",
+      "level": 1,
+      "location": "The Shadow Marches",
+      "edition": "5e",
+      "writer": "David Morris",
+      "storyline": "None"
+    },
+    {
+      "title": "Dream Eater",
+      "level": 15,
+      "location": "The Talenta Plains",
+      "edition": "5e",
+      "writer": "Celeste Conowitch",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "Dreams of Salvation",
+      "level": 3,
+      "location": "Breland - Salvation",
+      "edition": "5e",
+      "writer": "Fynn Headen",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "Dreams of Undeath",
+      "level": 1,
+      "location": "Thrane",
+      "edition": "5e",
+      "writer": "Gregory Hallenbeck",
+      "storyline": "Momento Mori trilogy"
+    },
+    {
+      "title": "Dulces Airship Pirates",
+      "level": "Unknown",
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Liam Carr",
+      "storyline": "None"
+    },
+    {
+      "title": "Eberron Gothic: Curse of the Thornwood",
+      "level": 5,
+      "location": "Thrane",
+      "edition": "5e",
+      "writer": "Stuart Broz",
+      "storyline": "None"
+    },
+    {
+      "title": "Edge of the Mists",
+      "level": 1,
+      "location": "The Mournland",
+      "edition": "5e",
+      "writer": "Christopher Robin Negelein",
+      "storyline": "None"
+    },
+    {
+      "title": "The Elves of Alfmyr",
+      "level": "Unknown",
+      "location": "The Lhazaar Principalities",
+      "edition": "5e",
+      "writer": "Anahita Asudani",
+      "storyline": "None"
+    },
+    {
+      "title": "The End of the Viper's Tail",
+      "level": 13,
+      "location": "Xen'drik",
+      "edition": "3e",
+      "writer": "Shawn Merwin",
+      "storyline": "Crimson Codex series"
+    },
+    {
+      "title": "Encounters in the Mournland",
+      "level": 1,
+      "location": "The Mournland",
+      "edition": "5e",
+      "writer": "Gregory Hallenbeck",
+      "storyline": "None"
+    },
+    {
+      "title": "Endgame 1: First Strike",
+      "level": 13,
+      "location": "Airship",
+      "edition": "3e",
+      "writer": "August Hahn",
+      "storyline": "Xen'drik Expeditions series"
+    },
+    {
+      "title": "Endgame 2: Last Stand",
+      "level": 13,
+      "location": "Airship",
+      "edition": "3e",
+      "writer": "Greg Marks",
+      "storyline": "Xen'drik Expeditions series"
+    },
+    {
+      "title": "Escape from Grea Tower",
+      "level": 8,
+      "location": "Breland - Wroat",
+      "edition": "3e",
+      "writer": "Greg Marks",
+      "storyline": "Mark of Heroes series"
+    },
+    {
+      "title": "Escape from Riedra",
+      "level": 7,
+      "location": "Sarlona",
+      "edition": "5e",
+      "writer": "Imogen Gingell",
+      "storyline": "None"
+    },
+    {
+      "title": "Escape from the Cyre 1313",
+      "level": 1,
+      "location": "Ravenloft",
+      "edition": "5e",
+      "writer": "Marcio \"SZakkariasz\"",
+      "storyline": "None"
+    },
+    {
+      "title": "Espionage in Grellreach",
+      "level": 2,
+      "location": "Darguun",
+      "edition": "5e",
+      "writer": "James Haeck",
+      "storyline": "Around Khorvaire in Fifty Days series"
+    },
+    {
+      "title": "Estranged Tower",
+      "level": 4,
+      "location": "Breland - Salvation",
+      "edition": "5e",
+      "writer": "Nathan Bond",
+      "storyline": "None"
+    },
+    {
+      "title": "Expedition Everice",
+      "level": 5,
+      "location": "Everice",
+      "edition": "5e",
+      "writer": "Mark Spezzano",
+      "storyline": "None"
+    },
+    {
+      "title": "Expedition to Khyber",
+      "level": 3,
+      "location": "The Demon Wastes",
+      "edition": "5e",
+      "writer": "Jeremy Melloul",
+      "storyline": "None"
+    },
+    {
+      "title": "Eyes of the Lich Queen",
+      "level": 5,
+      "location": [
+        "Argonnessen",
+        "The Lhazaar Principalities",
+        "Q'barra"
+      ],
+      "edition": "3e",
+      "writer": [
+        "Tim Hitchcock",
+        "Stephen Schubert",
+        "Nicolas Logue"
+      ],
+      "storyline": "None"
+    },
+    {
+      "title": "The Fall of Kasshta Keep",
+      "level": 5,
+      "location": "Sarlona",
+      "edition": "5e",
+      "writer": "John V. Mkitarian",
+      "storyline": "None"
+    },
+    {
+      "title": "Fallen Angel",
+      "level": 4,
+      "location": "Breland - Sharn",
+      "edition": "3e",
+      "writer": "Keith Baker",
+      "storyline": "Fallen trilogy"
+    },
+    {
+      "title": "Fallen Colossus",
+      "level": 4,
+      "location": "The Mournland",
+      "edition": "5e",
+      "writer": "Jon Ciccolini",
+      "storyline": "None"
+    },
+    {
+      "title": "The Fallen Mad",
+      "level": 5,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Shawn Merwin",
+      "storyline": "Fallen trilogy"
+    },
+    {
+      "title": "Fallen of Sharn",
+      "level": 5,
+      "location": "Breland - Sharn",
+      "edition": "3e",
+      "writer": [
+        "Kevin Lawson",
+        "David LoTempio",
+        "Shawn Merwin"
+      ],
+      "storyline": "Mark of Heroes series"
+    },
+    {
+      "title": "Fate, Interrupted",
+      "level": 10,
+      "location": "Airship",
+      "edition": "3e",
+      "writer": "August Hahn",
+      "storyline": "Covenant of Light series"
+    },
+    {
+      "title": "A Few Good Gnolls",
+      "level": 8,
+      "location": "Airship",
+      "edition": "3e",
+      "writer": [
+        "Sean Fleming",
+        "Kevin Tatroe"
+      ],
+      "storyline": "Blackwheel Company series"
+    },
+    {
+      "title": "Fiend Incursion?",
+      "level": 6,
+      "location": "The Demon Wastes",
+      "edition": "5e",
+      "writer": "Christian Eichhorn",
+      "storyline": "None"
+    },
+    {
+      "title": "Fiendfall",
+      "level": 12,
+      "location": "The Demon Wastes",
+      "edition": "5e",
+      "writer": "Kayla Bayens",
+      "storyline": "None"
+    },
+    {
+      "title": "The Final Tribute",
+      "level": 17,
+      "location": "Xen'drik",
+      "edition": "5e",
+      "writer": "Richard Green",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "Finale in Fire",
+      "level": 4,
+      "location": "The Demon Wastes",
+      "edition": "5e",
+      "writer": "James Haeck",
+      "storyline": "Around Khorvaire in Fifty Days series"
+    },
+    {
+      "title": "Finding a Home",
+      "level": 2,
+      "location": "Breland - Salvation",
+      "edition": "5e",
+      "writer": "Nathan Bond",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "Finding the Way",
+      "level": 3,
+      "location": "The Mror Holds",
+      "edition": "3e",
+      "writer": "Eric Williamson",
+      "storyline": "Mark of Heroes series"
+    },
+    {
+      "title": "Fire in the Heart of Madness",
+      "level": 4,
+      "location": "Airship",
+      "edition": "3e",
+      "writer": "Greg Marks",
+      "storyline": "None"
+    },
+    {
+      "title": "Fired & Forgotten",
+      "level": 1,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Imogen Gingell",
+      "storyline": "Convergence Manifesto series"
+    },
+    {
+      "title": "Flight of the Magpies",
+      "level": 3,
+      "location": "Ravenloft",
+      "edition": "5e",
+      "writer": "Marco Michelutto",
+      "storyline": "None"
+    },
+    {
+      "title": "Flying Fear",
+      "level": 1,
+      "location": "Ravenloft",
+      "edition": "5e",
+      "writer": "Davide Milano",
+      "storyline": "Shadows of the Fiend series"
+    },
+    {
+      "title": "Foggerkar",
+      "level": 6,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Christian Eichhorn",
+      "storyline": "None"
+    },
+    {
+      "title": "Forbidden Knowledge",
+      "level": 2,
+      "location": "Airship",
+      "edition": "3e",
+      "writer": "Shawn Merwin",
+      "storyline": "Crimson Codex series"
+    },
+    {
+      "title": "Forbidden Prophecy",
+      "level": 5,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Davide Quatrini",
+      "storyline": "None"
+    },
+    {
+      "title": "The Forge",
+      "level": 1,
+      "location": "The Mournland",
+      "edition": "5e",
+      "writer": "Dave Knighton",
+      "storyline": "None"
+    },
+    {
+      "title": "The Forgotten Forge",
+      "level": 1,
+      "location": "Breland - Sharn",
+      "edition": "3e",
+      "writer": "Keith Baker",
+      "storyline": "The Forgotten Forge series"
+    },
+    {
+      "title": "Forgotten Relics",
+      "level": 1,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Christopher Perkins",
+      "storyline": "None"
+    },
+    {
+      "title": "Freely Given",
+      "level": 5,
+      "location": "Breland - Sharn",
+      "edition": "3e",
+      "writer": "Greg Marks",
+      "storyline": "Mark of Heroes series"
+    },
+    {
+      "title": "Friendship in the Wilderness",
+      "level": 1,
+      "location": "Darguun",
+      "edition": "5e",
+      "writer": "James Haeck",
+      "storyline": "Around Khorvaire in Fifty Days series"
+    },
+    {
+      "title": "From Dust",
+      "level": 14,
+      "location": "The Mournland",
+      "edition": "5e",
+      "writer": "Andy Dempz",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "The Fruit of Memory",
+      "level": 2,
+      "location": "Breland",
+      "edition": "5e",
+      "writer": "Bum Lee",
+      "storyline": "The Branches of Time trilogy"
+    },
+    {
+      "title": "The Gain of Thrones",
+      "level": 1,
+      "location": "Breland",
+      "edition": "5e",
+      "writer": "Tyler Leonhardt",
+      "storyline": "Tales of the Dark Lanterns series"
+    },
+    {
+      "title": "Gambit at Dreadhold",
+      "level": 4,
+      "location": "The Lhazaar Principalities",
+      "edition": "3e",
+      "writer": "David Christ",
+      "storyline": "Mark of Heroes series"
+    },
+    {
+      "title": "Gathering at Gatherhold",
+      "level": 3,
+      "location": "The Talenta Plains",
+      "edition": "5e",
+      "writer": "James Haeck",
+      "storyline": "Around Khorvaire in Fifty Days series"
+    },
+    {
+      "title": "Get the Message",
+      "level": 3,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "James Introcaso",
+      "storyline": "None"
+    },
+    {
+      "title": "Ghost Town",
+      "level": 5,
+      "location": "The Mournland",
+      "edition": "5e",
+      "writer": "Gregory Hallenbeck",
+      "storyline": "None"
+    },
+    {
+      "title": "The Good Die Young",
+      "level": 3,
+      "location": "Xen'drik",
+      "edition": "3e",
+      "writer": "August Hahn",
+      "storyline": "Covenant of Light series"
+    },
+    {
+      "title": "Gold Rush in Mror",
+      "level": 5,
+      "location": "The Mror Holds",
+      "edition": "5e",
+      "writer": "Christian Eichhorn",
+      "storyline": "None"
+    },
+    {
+      "title": "The Goose of the Golden Eggs",
+      "level": 6,
+      "location": "Q'barra",
+      "edition": "5e",
+      "writer": "Davide Quatrini",
+      "storyline": "None"
+    },
+    {
+      "title": "Graduation Day",
+      "level": 3,
+      "location": "The Demon Wastes",
+      "edition": "5e",
+      "writer": [
+        "Dave Coulson",
+        "Adam M. Fulmer"
+      ],
+      "storyline": "None"
+    },
+    {
+      "title": "Grasp of the Emerald Claw",
+      "level": 6,
+      "location": [
+        "Karrnath",
+        "Airship"
+      ],
+      "edition": "3e",
+      "writer": [
+        "Bruce R. Cordell",
+        "Bill Slavicsek"
+      ],
+      "storyline": "None"
+    },
+    {
+      "title": "The Graywall Incident",
+      "level": 7,
+      "location": "Droaam",
+      "edition": "3e",
+      "writer": [
+        "Stephen Radney-MacFarland",
+        "Tim Sech"
+      ],
+      "storyline": "Mark of Heroes series"
+    },
+    {
+      "title": "Greater the Fall",
+      "level": 11,
+      "location": "Airship",
+      "edition": "3e",
+      "writer": "August Hahn",
+      "storyline": "Covenant of Light series"
+    },
+    {
+      "title": "Gulgo-13",
+      "level": 3,
+      "location": "The Mournland",
+      "edition": "5e",
+      "writer": "Christian Eichhorn",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "Gumshoe Graduation Day",
+      "level": "Unknown",
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Unknown",
+      "storyline": "None"
+    },
+    {
+      "title": "{Hack}: Coven",
+      "level": 3,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Christian Eichhorn",
+      "storyline": "None"
+    },
+    {
+      "title": "Happy-Go-Lucky",
+      "level": 13,
+      "location": "The Mournland",
+      "edition": "5e",
+      "writer": "Scott Moore",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "Haruuc's Tomb",
+      "level": "Unknown",
+      "location": "Darguun",
+      "edition": "4e",
+      "writer": "Craig Campbell",
+      "storyline": "None"
+    },
+    {
+      "title": "The Harvest of War",
+      "level": 1,
+      "location": "Karrnath",
+      "edition": "5e",
+      "writer": "Bum Lee",
+      "storyline": "The Branches of Time trilogy"
+    },
+    {
+      "title": "A Heart in Mourning",
+      "level": 6,
+      "location": "The Mournland",
+      "edition": "5e",
+      "writer": [
+        "Chad Justis",
+        "Aaron Killeen"
+      ],
+      "storyline": "Convergence Manifesto series"
+    },
+    {
+      "title": "Heart of the Forbidden Forge",
+      "level": 7,
+      "location": "Darguun",
+      "edition": "4e",
+      "writer": "Luke Johnson",
+      "storyline": "None"
+    },
+    {
+      "title": "Hell's Heart",
+      "level": 10,
+      "location": "Breland - Sharn",
+      "edition": "3e",
+      "writer": "Nicolas Logue",
+      "storyline": "Chimes at Midnight trilogy"
+    },
+    {
+      "title": "Help With Retrieval!",
+      "level": 5,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Christian Eichhorn",
+      "storyline": "None"
+    },
+    {
+      "title": "The Hidden Colony",
+      "level": "Unknown",
+      "location": "unknown",
+      "edition": "5e",
+      "writer": "Raff Marshall",
+      "storyline": "None"
+    },
+    {
+      "title": "A Holy Visit",
+      "level": 6,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Ashley Warren",
+      "storyline": "Embers of the Last War series"
+    },
+    {
+      "title": "House Hunting",
+      "level": 3,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Fynn Headen",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "House of Madness",
+      "level": 10,
+      "location": "Breland - Sharn",
+      "edition": "3e",
+      "writer": "Greg Marks",
+      "storyline": "Mark of Heroes series"
+    },
+    {
+      "title": "Hundred-Shard Stash",
+      "level": 1,
+      "location": "The Mournland",
+      "edition": "5e",
+      "writer": "Unknown",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "The Hunt for Red Wyvern",
+      "level": 6,
+      "location": "Airship",
+      "edition": "5e",
+      "writer": "Igor Comunale",
+      "storyline": "None"
+    },
+    {
+      "title": "I Have Reservations",
+      "level": 0,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Unknown",
+      "storyline": "None"
+    },
+    {
+      "title": "If At First",
+      "level": 8,
+      "location": "Xen'drik",
+      "edition": "3e",
+      "writer": "Shawn Merwin",
+      "storyline": "Crimson Codex series"
+    },
+    {
+      "title": "Into the Depths",
+      "level": 6,
+      "location": "Airship",
+      "edition": "5e",
+      "writer": "Unknown",
+      "storyline": "None"
+    },
+    {
+      "title": "Into the Great Beyond",
+      "level": 1,
+      "location": "The Mournland",
+      "edition": "5e",
+      "writer": "Nicholas Reed",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "The Iron Titan",
+      "level": 4,
+      "location": "Breland",
+      "edition": "5e",
+      "writer": [
+        "Will Doyle",
+        "James Introcaso",
+        "Shawn Merwin"
+      ],
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "It Was a Dark and Sooty Night",
+      "level": 9,
+      "location": "Xen'drik",
+      "edition": "5e",
+      "writer": "Alan Patrick",
+      "storyline": "Possession is Nine-Tenths series"
+    },
+    {
+      "title": "Jack of Daggers",
+      "level": 4,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Ginny Loveday",
+      "storyline": "Embers of the Last War series"
+    },
+    {
+      "title": "Journey to Salvation",
+      "level": 1,
+      "location": "Breland - Salvation",
+      "edition": "5e",
+      "writer": "Chris Lindsay",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "Judgment of Iron",
+      "level": 10,
+      "location": "The Mournland",
+      "edition": "5e",
+      "writer": "Richard Green",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "Jungle Secrets",
+      "level": 10,
+      "location": "Xen'drik",
+      "edition": "3e",
+      "writer": "Robert Wiese",
+      "storyline": "None"
+    },
+    {
+      "title": "Jurassic Ark",
+      "level": 3,
+      "location": "The Talenta Plains",
+      "edition": "5e",
+      "writer": "Tyler Leonhardt",
+      "storyline": "Tales of the Dark Lanterns series"
+    },
+    {
+      "title": "Just One Drink",
+      "level": "Any Level",
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Christopher Walz",
+      "storyline": "None"
+    },
+    {
+      "title": "Kaarver Estate",
+      "level": "Unknown",
+      "location": "unknown",
+      "edition": "5e",
+      "writer": "John Stancil",
+      "storyline": "None"
+    },
+    {
+      "title": "Kashakanta",
+      "level": 14,
+      "location": "The Demon Wastes",
+      "edition": "5e",
+      "writer": "Christopher Walz",
+      "storyline": "None"
+    },
+    {
+      "title": "Keep on the Shadowfell: Eberron Conversion",
+      "level": 1,
+      "location": "Karrnath",
+      "edition": "4e",
+      "writer": "Stephen Radney-MacFarland",
+      "storyline": "None"
+    },
+    {
+      "title": "A Keye Without a Locke",
+      "level": 5,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Logan Smith",
+      "storyline": "None"
+    },
+    {
+      "title": "The Khyber Heart",
+      "level": "Unknown",
+      "location": "unknown",
+      "edition": "5e",
+      "writer": "Nors",
+      "storyline": "None"
+    },
+    {
+      "title": "Khyber's Children",
+      "level": 3,
+      "location": "Breland - Sharn",
+      "edition": "3e",
+      "writer": "Greg Marks",
+      "storyline": "Cabal of Shadows series"
+    },
+    {
+      "title": "Khyber's Harvest",
+      "level": 2,
+      "location": "The Shadow Marches",
+      "edition": "4e",
+      "writer": "Keith Baker",
+      "storyline": "None"
+    },
+    {
+      "title": "The Killing Blade",
+      "level": 10,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Robert Adducci",
+      "storyline": "Embers of the Last War series"
+    },
+    {
+      "title": "King of the Heap",
+      "level": 3,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Will Doyle",
+      "storyline": "None"
+    },
+    {
+      "title": "The Korranberg Affair",
+      "level": 5,
+      "location": "Airship",
+      "edition": "3e",
+      "writer": "Shawn Merwin",
+      "storyline": "Crimson Codex series"
+    },
+    {
+      "title": "The Kundarak Job",
+      "level": 8,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Shawn Merwin",
+      "storyline": "Embers of the Last War series"
+    },
+    {
+      "title": "K'zzal",
+      "level": 5,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Christian Eichhorn",
+      "storyline": "None"
+    },
+    {
+      "title": "Lair of Minartis",
+      "level": 11,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Troy Taylor",
+      "storyline": "None"
+    },
+    {
+      "title": "The Last Day of Sharn",
+      "level": 7,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Sven Truckenbrodt",
+      "storyline": "None"
+    },
+    {
+      "title": "Last Hiss",
+      "level": "Unknown",
+      "location": "Droaam",
+      "edition": "5e",
+      "writer": "Rene Rodriguez",
+      "storyline": "None"
+    },
+    {
+      "title": "Last Stand at Copper Canyon",
+      "level": 7,
+      "location": "The Mournland",
+      "edition": "5e",
+      "writer": "Stacey Allan",
+      "storyline": "None"
+    },
+    {
+      "title": "The Last War",
+      "level": 20,
+      "location": "The Mournland",
+      "edition": "5e",
+      "writer": "Will Doyle",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "The Last Word",
+      "level": 6,
+      "location": [
+        "Breland",
+        "Breland - Wroat"
+      ],
+      "edition": "5e",
+      "writer": "Anne Gregersen",
+      "storyline": "None"
+    },
+    {
+      "title": "Legacy in the Clouds",
+      "level": 12,
+      "location": "Xen'drik",
+      "edition": "3e",
+      "writer": "Jacky Leung",
+      "storyline": "None"
+    },
+    {
+      "title": "The Legend of Sleepy Hollow",
+      "level": "Unknown",
+      "location": "The Eldeen Reaches",
+      "edition": "5e",
+      "writer": "S. J. Twining",
+      "storyline": "None"
+    },
+    {
+      "title": "Letters from the Heart",
+      "level": 2,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Bum Lee",
+      "storyline": "None"
+    },
+    {
+      "title": "Lhazaar's Truth",
+      "level": 1,
+      "location": "The Lhazaar Principalities",
+      "edition": "5e",
+      "writer": "Nausicaa Enriquez",
+      "storyline": "None"
+    },
+    {
+      "title": "Light Fingers, Heavy Hand",
+      "level": 2,
+      "location": "The Shadow Marches",
+      "edition": "5e",
+      "writer": "Joshua C. Kelly",
+      "storyline": "None"
+    },
+    {
+      "title": "The Light Keeper",
+      "level": 8,
+      "location": "The Mournland",
+      "edition": "5e",
+      "writer": "Bum Lee",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "Lights from the Ashes",
+      "level": 10,
+      "location": "The Mournland",
+      "edition": "5e",
+      "writer": "Juan Francisco Pereira",
+      "storyline": "None"
+    },
+    {
+      "title": "Live Another Day",
+      "level": 2,
+      "location": "Droaam",
+      "edition": "5e",
+      "writer": "Dave Knighton",
+      "storyline": "Convergence Manifesto series"
+    },
+    {
+      "title": "Living Legend",
+      "level": 3,
+      "location": "Darguun",
+      "edition": "5e",
+      "writer": [
+        "Will Brolley",
+        "Mark Navarre-Jones"
+      ],
+      "storyline": "Convergence Manifesto series"
+    },
+    {
+      "title": "Long Way Home",
+      "level": "Unknown",
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Iain Skylar Twining",
+      "storyline": "None"
+    },
+    {
+      "title": "A Looming Darkness",
+      "level": 4,
+      "location": "Karrnath",
+      "edition": "5e",
+      "writer": "Ukulele Bard",
+      "storyline": "None"
+    },
+    {
+      "title": "Lord Bucket",
+      "level": 9,
+      "location": "Breland - Salvation",
+      "edition": "5e",
+      "writer": "Travis Woodall",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "Lost in Dreams",
+      "level": 7,
+      "location": "Xen'drik",
+      "edition": "5e",
+      "writer": "Nausicaa Enriquez",
+      "storyline": "Convergence Manifesto series"
+    },
+    {
+      "title": "The Lost Temple of Tiamat",
+      "level": 6,
+      "location": "The Eldeen Reaches",
+      "edition": "5e",
+      "writer": "Ben Rowe",
+      "storyline": "None"
+    },
+    {
+      "title": "The Lover's Potion",
+      "level": 1,
+      "location": "Aundair",
+      "edition": "5e",
+      "writer": "Bum Lee",
+      "storyline": "None"
+    },
+    {
+      "title": "The Mabar Conspiracy",
+      "level": 18,
+      "location": "The Mournland",
+      "edition": "5e",
+      "writer": "Nicholas Reed",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "The Mad Mage of Xen'drik",
+      "level": 5,
+      "location": "Xen'drik",
+      "edition": "5e",
+      "writer": "Travis Legge",
+      "storyline": "None"
+    },
+    {
+      "title": "MagicPunk: The Heist",
+      "level": 5,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Unknown",
+      "storyline": "None"
+    },
+    {
+      "title": "The Manor of House Hippocampi",
+      "level": 5,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Pete McDonald",
+      "storyline": "None"
+    },
+    {
+      "title": "March of Madness",
+      "level": "Unknown",
+      "location": "The Shadow Marches",
+      "edition": "5e",
+      "writer": "Andrew Bishkinskyi",
+      "storyline": "Convergence Manifesto series"
+    },
+    {
+      "title": "March of the Colossus",
+      "level": 14,
+      "location": "Xen'drik",
+      "edition": "5e",
+      "writer": "Imogen Gingell",
+      "storyline": "None"
+    },
+    {
+      "title": "The Mark of Prophecy",
+      "level": 1,
+      "location": [
+        "Breland - Sharn",
+        "Cyre (pre 994YK)"
+      ],
+      "edition": "4e",
+      "writer": "Keith Baker",
+      "storyline": "None"
+    },
+    {
+      "title": "Marked Man",
+      "level": 3,
+      "location": "Xen'drik",
+      "edition": "3e",
+      "writer": "Brian Mackey",
+      "storyline": "Blackwheel Company series"
+    },
+    {
+      "title": "The Maze of Shattered Souls",
+      "level": 10,
+      "location": "Xen'drik",
+      "edition": "4e",
+      "writer": "James Wyatt",
+      "storyline": "None"
+    },
+    {
+      "title": "Mere of Shattered Souls",
+      "level": 4,
+      "location": [
+        "Xen'drik",
+        "Airship"
+      ],
+      "edition": "3e",
+      "writer": "August Hahn",
+      "storyline": "Xen'drik Expeditions series"
+    },
+    {
+      "title": "Midnight in Moonlight Grove",
+      "level": 3,
+      "location": "The Eldeen Reaches",
+      "edition": "5e",
+      "writer": "Karl Kreutzer",
+      "storyline": "None"
+    },
+    {
+      "title": "The Missing Schema",
+      "level": 1,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Elven Tower",
+      "storyline": "Sharn trilogy"
+    },
+    {
+      "title": "Mission Infernal",
+      "level": 10,
+      "location": "The Demon Wastes",
+      "edition": "5e",
+      "writer": "Tyler Leonhardt",
+      "storyline": "Tales of the Dark Lanterns series"
+    },
+    {
+      "title": "The Mokron Toch Gladiators",
+      "level": 1,
+      "location": "Darguun",
+      "edition": "5e",
+      "writer": "Dimitri Zanella",
+      "storyline": "None"
+    },
+    {
+      "title": "Monkey Wrenches",
+      "level": 3,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Eran Arbel",
+      "storyline": "None"
+    },
+    {
+      "title": "Monsters' Ink",
+      "level": 8,
+      "location": "Droaam",
+      "edition": "5e",
+      "writer": "Tyler Leonhardt",
+      "storyline": "Tales of the Dark Lanterns series"
+    },
+    {
+      "title": "The Morblud Den",
+      "level": 1,
+      "location": "The Talenta Plains",
+      "edition": "5e",
+      "writer": "Alexander Laferriere",
+      "storyline": "None"
+    },
+    {
+      "title": "More Than Meets the Eye",
+      "level": 4,
+      "location": "The Talenta Plains",
+      "edition": "5e",
+      "writer": "DonewithDeserts",
+      "storyline": "None"
+    },
+    {
+      "title": "The Most Dangerous Game",
+      "level": 1,
+      "location": "Xen'drik",
+      "edition": "5e",
+      "writer": "S. J. Twining",
+      "storyline": "None"
+    },
+    {
+      "title": "Mote in the Eye of Chaos",
+      "level": 8,
+      "location": "Q'barra",
+      "edition": "3e",
+      "writer": "Stephen Radney-MacFarland",
+      "storyline": "Mark of Heroes series"
+    },
+    {
+      "title": "The Mourn Identity",
+      "level": 7,
+      "location": "The Mournland",
+      "edition": "5e",
+      "writer": "Tyler Leonhardt",
+      "storyline": "Tales of the Dark Lanterns series"
+    },
+    {
+      "title": "The Mourning After",
+      "level": 1,
+      "location": "Ravenloft",
+      "edition": "5e",
+      "writer": "Andrew Bishkinskyi",
+      "storyline": "None"
+    },
+    {
+      "title": "The Mourning Outpost of Cyre",
+      "level": 3,
+      "location": "The Mournland",
+      "edition": "5e",
+      "writer": "Cole M. Bonnema",
+      "storyline": "None"
+    },
+    {
+      "title": "Mournland Salvage",
+      "level": 4,
+      "location": "The Mournland",
+      "edition": "5e",
+      "writer": "Gregory Hallenbeck",
+      "storyline": "None"
+    },
+    {
+      "title": "Murder in Korunda Gate",
+      "level": 5,
+      "location": "The Mror Holds",
+      "edition": "5e",
+      "writer": "Az Copey",
+      "storyline": "None"
+    },
+    {
+      "title": "Murder in Morport",
+      "level": "Unknown",
+      "location": "unknown",
+      "edition": "5e",
+      "writer": "Eric Gutierrez",
+      "storyline": "None"
+    },
+    {
+      "title": "Murder in Oakbridge",
+      "level": 5,
+      "location": "Breland - Sharn",
+      "edition": "3e",
+      "writer": [
+        "David LoTempio",
+        "Kevin Lawson"
+      ],
+      "storyline": "None"
+    },
+    {
+      "title": "Murder in Salvation",
+      "level": 3,
+      "location": "Breland - Salvation",
+      "edition": "5e",
+      "writer": "Fynn Headen",
+      "storyline": "None"
+    },
+    {
+      "title": "Murder in Skyway",
+      "level": 1,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Greg Marks",
+      "storyline": "Embers of the Last War series"
+    },
+    {
+      "title": "Murder in the Hot Springs",
+      "level": 8,
+      "location": "The Mournland",
+      "edition": "5e",
+      "writer": "Bum Lee",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "Murder Mystery on the Lightning Rail",
+      "level": 5,
+      "location": "Lightning Rail",
+      "edition": "5e",
+      "writer": "Cameron Day",
+      "storyline": "None"
+    },
+    {
+      "title": "Murder on the Eberron Express",
+      "level": 6,
+      "location": "Lightning Rail",
+      "edition": "5e",
+      "writer": "Orla ni Dhuill",
+      "storyline": "None"
+    },
+    {
+      "title": "Murder on the Halcyon",
+      "level": 1,
+      "location": "Ravenloft",
+      "edition": "5e",
+      "writer": "Justice Arman",
+      "storyline": "None"
+    },
+    {
+      "title": "Murder on the Orien Express",
+      "level": "Unknown",
+      "location": "Lightning Rail",
+      "edition": "5e",
+      "writer": "Unknown",
+      "storyline": "None"
+    },
+    {
+      "title": "My Undying Heart",
+      "level": 11,
+      "location": "Karrnath",
+      "edition": "5e",
+      "writer": "Tom \"SEvhelm\" Donovan",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "Native Intelligence",
+      "level": "Unknown",
+      "location": "Xen'drik",
+      "edition": "3e",
+      "writer": [
+        "David LoTempio",
+        "Shawn Merwin"
+      ],
+      "storyline": "Crimson Codex series"
+    },
+    {
+      "title": "Necklace of Death",
+      "level": 1,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Troy Taylor",
+      "storyline": "None"
+    },
+    {
+      "title": "Neon Knights",
+      "level": 4,
+      "location": "The Mournland",
+      "edition": "5e",
+      "writer": "Christian Eichhorn",
+      "storyline": "None"
+    },
+    {
+      "title": "The New Dawn of Lastkeep",
+      "level": 1,
+      "location": "The Mournland",
+      "edition": "5e",
+      "writer": "Matt Butcher",
+      "storyline": "None"
+    },
+    {
+      "title": "The Night Land",
+      "level": 1,
+      "location": "The Mournland",
+      "edition": "5e",
+      "writer": "Shawn Merwin",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "Night of Shadows",
+      "level": 5,
+      "location": "Airship",
+      "edition": "3e",
+      "writer": "Gary Affeldt",
+      "storyline": "Cabal of Shadows series"
+    },
+    {
+      "title": "Night's Gambit",
+      "level": 4,
+      "location": "Karrnath",
+      "edition": "5e",
+      "writer": "Imogen Gingell",
+      "storyline": "Convergence Manifesto series"
+    },
+    {
+      "title": "Nightfall on Sorrowdusk",
+      "level": 10,
+      "location": "Xen'drik",
+      "edition": "3e",
+      "writer": "Brian Mackey",
+      "storyline": "Xen'drik Expeditions series"
+    },
+    {
+      "title": "Nightmare on the Mournland Express",
+      "level": 6,
+      "location": "Lightning Rail",
+      "edition": "5e",
+      "writer": "Anthony Turco",
+      "storyline": "None"
+    },
+    {
+      "title": "Nightmares of Salvation",
+      "level": 3,
+      "location": "The Mournland",
+      "edition": "5e",
+      "writer": "Fynn Headen",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "Nine-Pin Pontra",
+      "level": 0,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Unknown",
+      "storyline": "Broach Poacher Mysteries trilogy"
+    },
+    {
+      "title": "No Ticket",
+      "level": 2,
+      "location": "Lightning Rail",
+      "edition": "3e",
+      "writer": "Stephen Radney-MacFarland",
+      "storyline": "Mark of Heroes series"
+    },
+    {
+      "title": "No Way Out But Through",
+      "level": 8,
+      "location": [
+        "The Mournland",
+        "Lightning Rail"
+      ],
+      "edition": "5e",
+      "writer": "K. Meza",
+      "storyline": "None"
+    },
+    {
+      "title": "Noble Savages",
+      "level": 8,
+      "location": "Airship",
+      "edition": "3e",
+      "writer": "August Hahn",
+      "storyline": "Covenant of Light series"
+    },
+    {
+      "title": "None Left Behind",
+      "level": 6,
+      "location": "Xen'drik",
+      "edition": "3e",
+      "writer": [
+        "Greg Hallenbeck",
+        "Kevin Tatroe"
+      ],
+      "storyline": "Blackwheel Company series"
+    },
+    {
+      "title": "Nothing to Lose But Your Chains",
+      "level": 3,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Sean Tadsen",
+      "storyline": "None"
+    },
+    {
+      "title": "Of Fumes and Fortunes",
+      "level": 3,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Tim Mangan II",
+      "storyline": "None"
+    },
+    {
+      "title": "Off the Rails (I)",
+      "level": "Unknown",
+      "location": "Lightning Rail",
+      "edition": "5e",
+      "writer": "Kyle Carty",
+      "storyline": "None"
+    },
+    {
+      "title": "Off the Rails (II)",
+      "level": 5,
+      "location": "Lightning Rail",
+      "edition": "5e",
+      "writer": "Unknown",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "Old Scores",
+      "level": 20,
+      "location": "Breland - Salvation",
+      "edition": "5e",
+      "writer": "Will Doyle",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "Once by Ice, Twice by Madness",
+      "level": 2,
+      "location": "The Demon Wastes",
+      "edition": "5e",
+      "writer": "Kayla Bayens",
+      "storyline": "None"
+    },
+    {
+      "title": "Once Upon a Time in Q'barra",
+      "level": 5,
+      "location": "Q'barra",
+      "edition": "5e",
+      "writer": "Davide Quatrini",
+      "storyline": "None"
+    },
+    {
+      "title": "One Way to Murder",
+      "level": 5,
+      "location": "Lightning Rail",
+      "edition": "5e",
+      "writer": "Unknown",
+      "storyline": "None"
+    },
+    {
+      "title": "The Only Docent Thing to Do",
+      "level": 6,
+      "location": "Valenar",
+      "edition": "5e",
+      "writer": "Anthony Alipio",
+      "storyline": "None"
+    },
+    {
+      "title": "Out of Space and Time",
+      "level": 1,
+      "location": "Breland",
+      "edition": "5e",
+      "writer": [
+        "Josh Heath",
+        "Travis Legge"
+      ],
+      "storyline": "None"
+    },
+    {
+      "title": "Pariah",
+      "level": 10,
+      "location": "Airship",
+      "edition": "3e",
+      "writer": "Brian Mackey",
+      "storyline": "Blackwheel Company series"
+    },
+    {
+      "title": "Parliament of Gears",
+      "level": 8,
+      "location": "The Mournland",
+      "edition": "5e",
+      "writer": "Ian Hawthorne",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "Perfect Timing",
+      "level": 3,
+      "location": "Karrnath",
+      "edition": "5e",
+      "writer": [
+        "Laura Hirsbrunner",
+        "Derek Myers"
+      ],
+      "storyline": "Convergence Manifesto series"
+    },
+    {
+      "title": "Pilgrims of the Grave",
+      "level": 1,
+      "location": "Karrnath",
+      "edition": "5e",
+      "writer": [
+        "Kyle Fontenot",
+        "D. G. Landreneau"
+      ],
+      "storyline": "None"
+    },
+    {
+      "title": "Pirate's Bounty and the Isle of Fire",
+      "level": 1,
+      "location": "The Lhazaar Principalities",
+      "edition": "3e",
+      "writer": "Robert Wiese",
+      "storyline": "Mark of Heroes series"
+    },
+    {
+      "title": "Pirates of Carey Bean",
+      "level": 5,
+      "location": "Lightning Rail",
+      "edition": "5e",
+      "writer": "Tyler Leonhardt",
+      "storyline": "Tales of the Dark Lanterns series"
+    },
+    {
+      "title": "Pit of the Fire Lord",
+      "level": 8,
+      "location": "Airship",
+      "edition": "3e",
+      "writer": "Andy Collins",
+      "storyline": "Shards of Eberron trilogy"
+    },
+    {
+      "title": "A Plague Upon Your Houses",
+      "level": 9,
+      "location": "Airship",
+      "edition": "3e",
+      "writer": "Brian Mackey",
+      "storyline": "Blackwheel Company series"
+    },
+    {
+      "title": "The Plot in Northmarket",
+      "level": 3,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Ferret Foundry",
+      "storyline": "None"
+    },
+    {
+      "title": "Price of Progress",
+      "level": 2,
+      "location": "Xen'drik",
+      "edition": "3e",
+      "writer": "Brian Mackey",
+      "storyline": "Blackwheel Company series"
+    },
+    {
+      "title": "Price of Virtue",
+      "level": 6,
+      "location": "Airship",
+      "edition": "3e",
+      "writer": "August Hahn",
+      "storyline": "Covenant of Light series"
+    },
+    {
+      "title": "Principal of the Matter",
+      "level": 1,
+      "location": "Breland - Sharn",
+      "edition": "3e",
+      "writer": "Brian Mackey",
+      "storyline": "Blackwheel Company series"
+    },
+    {
+      "title": "Prophecy's Unwitting Servant",
+      "level": 1,
+      "location": "Airship",
+      "edition": "3e",
+      "writer": "Shawn Merwin",
+      "storyline": "Crimson Codex series"
+    },
+    {
+      "title": "The Queen with Burning Eyes",
+      "level": 1,
+      "location": "Breland - Sharn",
+      "edition": "3e",
+      "writer": "James Wyatt",
+      "storyline": "None"
+    },
+    {
+      "title": "The Queen with Burning Eyes (II)",
+      "level": 2,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "S. J. Twining",
+      "storyline": "None"
+    },
+    {
+      "title": "Queen Mishann's Revenge",
+      "level": 8,
+      "location": "Breland - Salvation",
+      "edition": "5e",
+      "writer": "Bum Lee",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "Quoth the Raven",
+      "level": 8,
+      "location": "Breland - Sharn",
+      "edition": "3e",
+      "writer": "Nicolas Logue",
+      "storyline": "Chimes at Midnight trilogy"
+    },
+    {
+      "title": "Race Through Q'barra",
+      "level": "Unknown",
+      "location": "Q'barra",
+      "edition": "5e",
+      "writer": "Unknown",
+      "storyline": "None"
+    },
+    {
+      "title": "A Race to the Sea",
+      "level": 8,
+      "location": "The Mournland",
+      "edition": "5e",
+      "writer": "Bum Lee",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "Racing Midnight",
+      "level": 8,
+      "location": "Airship",
+      "edition": "3e",
+      "writer": "Greg Marks",
+      "storyline": "Cabal of Shadows series"
+    },
+    {
+      "title": "Rain Drops",
+      "level": 1,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "David Morris",
+      "storyline": "None"
+    },
+    {
+      "title": "Reclaiming a Forge!",
+      "level": 5,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Christian Eichhorn",
+      "storyline": "None"
+    },
+    {
+      "title": "Red Dawn",
+      "level": 2,
+      "location": "Aundair",
+      "edition": "5e",
+      "writer": "Matthew Jarmak",
+      "storyline": "None"
+    },
+    {
+      "title": "Red Talon's Lair",
+      "level": 5,
+      "location": "Airship",
+      "edition": "5e",
+      "writer": "Davide Quatrini",
+      "storyline": "None"
+    },
+    {
+      "title": "Reflections of the Delirium Stone",
+      "level": 8,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Greg Marks",
+      "storyline": "None"
+    },
+    {
+      "title": "Reflections of the Multiverse",
+      "level": 1,
+      "location": "Breland - Wroat",
+      "edition": "5e",
+      "writer": "Stephen Radney-MacFarland",
+      "storyline": "Mark of Heroes series"
+    },
+    {
+      "title": "Ride the Lightning",
+      "level": 13,
+      "location": "The Mournland",
+      "edition": "5e",
+      "writer": "Davide Milano",
+      "storyline": "None"
+    },
+    {
+      "title": "Riding the Rail",
+      "level": 5,
+      "location": "Lightning Rail",
+      "edition": "5e",
+      "writer": "Christopher Wissel",
+      "storyline": "None"
+    },
+    {
+      "title": "Rime or Reason",
+      "level": 2,
+      "location": "The Frostfell",
+      "edition": "5e",
+      "writer": [
+        "David Morris",
+        "Anthony Turco"
+      ],
+      "storyline": "Convergence Manifesto series"
+    },
+    {
+      "title": "The Rising City",
+      "level": 16,
+      "location": "The Mournland",
+      "edition": "5e",
+      "writer": [
+        "Will Doyle",
+        "Tony Porteous"
+      ],
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "Rolling Thunder",
+      "level": 8,
+      "location": "Lightning Rail",
+      "edition": "5e",
+      "writer": [
+        "Will Doyle",
+        "Tony Porteous"
+      ],
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "Ruins of Madness",
+      "level": 1,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Davide Milano",
+      "storyline": "Shadows of the Fiend series"
+    },
+    {
+      "title": "Rumors of the Beast",
+      "level": 6,
+      "location": "The Eldeen Reaches",
+      "edition": "5e",
+      "writer": "Andrew Walker",
+      "storyline": "None"
+    },
+    {
+      "title": "Sabotage Over Lake Cyre",
+      "level": 2,
+      "location": "The Mournland",
+      "edition": "5e",
+      "writer": "James Haeck",
+      "storyline": "Around Khorvaire in Fifty Days series"
+    },
+    {
+      "title": "The Sahuagin Stone",
+      "level": 1,
+      "location": "Airship",
+      "edition": "3e",
+      "writer": "Greg Marks",
+      "storyline": "Cabal of Shadows series"
+    },
+    {
+      "title": "Salvage Inspection",
+      "level": 3,
+      "location": "Breland - Salvation",
+      "edition": "5e",
+      "writer": "Fynn Headen",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "Sands of Fate and Fortune",
+      "level": 6,
+      "location": "Xen'drik",
+      "edition": "3e",
+      "writer": "Shawn Merwin",
+      "storyline": "Xen'drik Expeditions series"
+    },
+    {
+      "title": "The Saviour of Sharn",
+      "level": "Unknown",
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Paul Bimler",
+      "storyline": "None"
+    },
+    {
+      "title": "Scales of Power",
+      "level": 3,
+      "location": "Q'barra",
+      "edition": "5e",
+      "writer": "Daniel Phillips",
+      "storyline": "None"
+    },
+    {
+      "title": "Scales of War",
+      "level": 18,
+      "location": "The Mournland",
+      "edition": "5e",
+      "writer": "Alan Patrick",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "Scandal at Saffron Heights",
+      "level": 6,
+      "location": "Aundair",
+      "edition": "5e",
+      "writer": "Stephen Rhodes",
+      "storyline": "None"
+    },
+    {
+      "title": "A Scandal in Sharn",
+      "level": 1,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Logan Smith",
+      "storyline": "None"
+    },
+    {
+      "title": "Scheme Starmote",
+      "level": 5,
+      "location": "Xen'drik",
+      "edition": "5e",
+      "writer": "Mark Spezzano",
+      "storyline": "None"
+    },
+    {
+      "title": "School of Hard Knocks",
+      "level": 5,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Alan Patrick",
+      "storyline": "Possession is Nine-Tenths series"
+    },
+    {
+      "title": "Searching for Secrets",
+      "level": 9,
+      "location": "Airship",
+      "edition": "5e",
+      "writer": "Travis Woodall",
+      "storyline": "Embers of the Last War series"
+    },
+    {
+      "title": "Secrets Below",
+      "level": 10,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "M. T. Black",
+      "storyline": "None"
+    },
+    {
+      "title": "The Secrets of the Missing Researcher",
+      "level": 3,
+      "location": "Zilargo",
+      "edition": "5e",
+      "writer": "Joe Raso",
+      "storyline": "None"
+    },
+    {
+      "title": "Secrets of the Trade",
+      "level": 5,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Taylor Catron",
+      "storyline": "None"
+    },
+    {
+      "title": "The Seeds of Revolution",
+      "level": 3,
+      "location": "Aundair",
+      "edition": "5e",
+      "writer": "Bum Lee",
+      "storyline": "The Branches of Time trilogy"
+    },
+    {
+      "title": "Seekers of the Ashen Crown",
+      "level": 2,
+      "location": [
+        "Breland - Greywall",
+        "Breland - Sharn",
+        "Breland - Six Kings"
+      ],
+      "edition": "4e",
+      "writer": [
+        "Scott Fitzgerald Gray",
+        "Chris Sims"
+      ],
+      "storyline": "None"
+    },
+    {
+      "title": "The Seer's Ruin",
+      "level": 7,
+      "location": "The Demon Wastes",
+      "edition": "5e",
+      "writer": "Joe Raso",
+      "storyline": "None"
+    },
+    {
+      "title": "Servants of the Past",
+      "level": 17,
+      "location": "The Mournland",
+      "edition": "5e",
+      "writer": "Unknown",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "Shaazarak",
+      "level": 8,
+      "location": "The Demon Wastes",
+      "edition": "5e",
+      "writer": "Cat Evans",
+      "storyline": "None"
+    },
+    {
+      "title": "The Shadowflame Altar",
+      "level": "Unknown",
+      "location": "unknown",
+      "edition": "5e",
+      "writer": "Unknown",
+      "storyline": "Shadows of the Fiend series"
+    },
+    {
+      "title": "Shadows of the Last War",
+      "level": 2,
+      "location": [
+        "Breland - Sharn",
+        "Darguun",
+        "The Mournland"
+      ],
+      "edition": "3e",
+      "writer": "Keith Baker",
+      "storyline": "The Forgotten Forge series"
+    },
+    {
+      "title": "Shadows Over Stormreach",
+      "level": 2,
+      "location": "Xen'drik ' Stormreach",
+      "edition": "3e",
+      "writer": "Chris Sims",
+      "storyline": "Cabal of Shadows series"
+    },
+    {
+      "title": "Shards of Galifar 1",
+      "level": 1,
+      "location": "Breland - Sharn",
+      "edition": "4e",
+      "writer": "Unknown",
+      "storyline": "Shards of Galifar trilogy"
+    },
+    {
+      "title": "Shards of Galifar 2",
+      "level": 2,
+      "location": "Breland - Sharn",
+      "edition": "4e",
+      "writer": "Unknown",
+      "storyline": "Shards of Galifar trilogy"
+    },
+    {
+      "title": "Shards of Galifar 3",
+      "level": 3,
+      "location": "Breland - Sharn",
+      "edition": "4e",
+      "writer": "Unknown",
+      "storyline": "Shards of Galifar trilogy"
+    },
+    {
+      "title": "Shargon's Rage",
+      "level": 7,
+      "location": [
+        "Airship",
+        "Ravenloft"
+      ],
+      "edition": "3e",
+      "writer": "Brian Mackey",
+      "storyline": "Xen'drik Expeditions series"
+    },
+    {
+      "title": "Sharn: City of Blood!",
+      "level": 3,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Unknown",
+      "storyline": "None"
+    },
+    {
+      "title": "A Shattered Mind's Maze",
+      "level": 11,
+      "location": "Xen'drik",
+      "edition": "3e",
+      "writer": "Alana Abbott",
+      "storyline": "None"
+    },
+    {
+      "title": "The Shifting Scales",
+      "level": 1,
+      "location": "Q'barra",
+      "edition": "5e",
+      "writer": "Brian Hendershot",
+      "storyline": "None"
+    },
+    {
+      "title": "Shortcut Through Dal Quor",
+      "level": 3,
+      "location": "Dal Quor",
+      "edition": "5e",
+      "writer": "James Haeck",
+      "storyline": "Around Khorvaire in Fifty Days series"
+    },
+    {
+      "title": "Siberys Scramble",
+      "level": 5,
+      "location": "Xen'drik",
+      "edition": "5e",
+      "writer": "Chris Hopper",
+      "storyline": "Shard Wars series"
+    },
+    {
+      "title": "The Silver Flame of Eston",
+      "level": 6,
+      "location": "The Mournland",
+      "edition": "5e",
+      "writer": "Brian Hamilton",
+      "storyline": "None"
+    },
+    {
+      "title": "The Silvered Edge of Twilight",
+      "level": 4,
+      "location": [
+        "The Eldeen Reaches",
+        "Thrane",
+        "Lightning Rail"
+      ],
+      "edition": "5e",
+      "writer": [
+        "Will Brolley",
+        "Ed Chivers"
+      ],
+      "storyline": "Convergence Manifesto series"
+    },
+    {
+      "title": "Sins from the Last War",
+      "level": 4,
+      "location": "The Talenta Plains",
+      "edition": "5e",
+      "writer": "DonewithDeserts",
+      "storyline": "None"
+    },
+    {
+      "title": "Sins of War",
+      "level": 5,
+      "location": "Aundair",
+      "edition": "5e",
+      "writer": "Davide Quatrini",
+      "storyline": "None"
+    },
+    {
+      "title": "Siren's Whelk",
+      "level": 0,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Unknown",
+      "storyline": "Broach Poacher Mysteries trilogy"
+    },
+    {
+      "title": "Six Stones",
+      "level": 1,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "'Imi",
+      "storyline": "None"
+    },
+    {
+      "title": "Skybridge Skirmish",
+      "level": 2,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Unknown",
+      "storyline": "None"
+    },
+    {
+      "title": "Skyfall",
+      "level": 7,
+      "location": "Airship",
+      "edition": "5e",
+      "writer": [
+        "Jarrod Taylor",
+        "Imogen Gingell",
+        "Richard Duryea"
+      ],
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "Snail Tale",
+      "level": 3,
+      "location": "The Mournland",
+      "edition": "5e",
+      "writer": "Fynn Headen",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "Song of the Sky",
+      "level": 7,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Stacey Allan",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "The Sorcerer's Tome",
+      "level": 9,
+      "location": "Aundair",
+      "edition": "5e",
+      "writer": "Tyler Leonhardt",
+      "storyline": "Tales of the Dark Lanterns series"
+    },
+    {
+      "title": "Special Delivery",
+      "level": 3,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Travis Woodall",
+      "storyline": "None"
+    },
+    {
+      "title": "Spirit Train",
+      "level": 11,
+      "location": "The Mournland",
+      "edition": "5e",
+      "writer": "Travis Woodall",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "Steel Elysium",
+      "level": 5,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Christian Eichhorn",
+      "storyline": "None"
+    },
+    {
+      "title": "Steel Shadows",
+      "level": 7,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Keith Baker",
+      "storyline": "None"
+    },
+    {
+      "title": "Stokes' Irregulars",
+      "level": 1,
+      "location": [
+        "The Mournland",
+        "Cyre (pre 994YK)"
+      ],
+      "edition": "5e",
+      "writer": "Unknown",
+      "storyline": "None"
+    },
+    {
+      "title": "Stonefire",
+      "level": 13,
+      "location": "Thrane",
+      "edition": "5e",
+      "writer": "Rich Lescouflair",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "Storm Over the Howling Peaks",
+      "level": 1,
+      "location": [
+        "Ravenloft",
+        "Zilargo"
+      ],
+      "edition": "5e",
+      "writer": "James Haeck",
+      "storyline": "Around Khorvaire in Fifty Days series"
+    },
+    {
+      "title": "Stormrider Slept Here",
+      "level": 9,
+      "location": "Airship",
+      "edition": "3e",
+      "writer": "Alana Abbott",
+      "storyline": "Crimson Codex series"
+    },
+    {
+      "title": "A Strange Awakening",
+      "level": "Unknown",
+      "location": "unknown",
+      "edition": "5e",
+      "writer": "John Stancil",
+      "storyline": "None"
+    },
+    {
+      "title": "Surprise Visitor",
+      "level": 3,
+      "location": "Breland - Salvation",
+      "edition": "5e",
+      "writer": "Nathan Bond",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "Taming the Hydra",
+      "level": 9,
+      "location": "Airship",
+      "edition": "3e",
+      "writer": "Jason Mead",
+      "storyline": "Xen'drik Expeditions series"
+    },
+    {
+      "title": "Tarnished Reputation",
+      "level": 5,
+      "location": "Xen'drik",
+      "edition": "5e",
+      "writer": "Kevin Tatroe",
+      "storyline": "Blackwheel Company series"
+    },
+    {
+      "title": "Taste NRG9000",
+      "level": 1,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Christian Eichhorn",
+      "storyline": "None"
+    },
+    {
+      "title": "Tatters of the Titan Scroll",
+      "level": 1,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Dave Coulson",
+      "storyline": "None"
+    },
+    {
+      "title": "Temple Heist",
+      "level": 6,
+      "location": "The Mournland",
+      "edition": "5e",
+      "writer": "Davide Quatrini",
+      "storyline": "None"
+    },
+    {
+      "title": "Temple of the Scorpion God",
+      "level": 7,
+      "location": "Xen'drik",
+      "edition": "3e",
+      "writer": "Andy Collins",
+      "storyline": "Shards of Eberron trilogy"
+    },
+    {
+      "title": "Tension in Thaliost",
+      "level": "Any Level",
+      "location": "Thrane",
+      "edition": "5e",
+      "writer": "Nicolas Carrillo-Santarelli",
+      "storyline": "None"
+    },
+    {
+      "title": "Tensions Rising",
+      "level": 4,
+      "location": "Aundair",
+      "edition": "5e",
+      "writer": "Ryan Smalley",
+      "storyline": "None"
+    },
+    {
+      "title": "Terror in the Deep",
+      "level": 3,
+      "location": "Xen'drik",
+      "edition": "5e",
+      "writer": [
+        "Ed Chivers",
+        "Allison Larrabee"
+      ],
+      "storyline": "None"
+    },
+    {
+      "title": "Test of Mettle",
+      "level": 7,
+      "location": "Xen'drik",
+      "edition": "3e",
+      "writer": "Mickey Tan",
+      "storyline": "Blackwheel Company series"
+    },
+    {
+      "title": "Thelanis: The Moonlit Garden",
+      "level": 5,
+      "location": "Thelanis",
+      "edition": "5e",
+      "writer": "Az Copey",
+      "storyline": "None"
+    },
+    {
+      "title": "Things Fall Apart",
+      "level": 10,
+      "location": "Xen'drik ' Stormreach",
+      "edition": "5e",
+      "writer": "August Hahn",
+      "storyline": "Covenant of Light series"
+    },
+    {
+      "title": "The Third Protocol",
+      "level": 4,
+      "location": "Breland - Salvation",
+      "edition": "5e",
+      "writer": "M. T. Black",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "Thirst for Blood and Stone",
+      "level": 10,
+      "location": "Xen'drik",
+      "edition": "3e",
+      "writer": "August Hahn",
+      "storyline": "Cabal of Shadows series"
+    },
+    {
+      "title": "Three Sheets to the Wind",
+      "level": 5,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Jeffrey Pannell",
+      "storyline": "None"
+    },
+    {
+      "title": "Tides of Danger",
+      "level": 2,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Davide Milano",
+      "storyline": "Shadows of the Fiend series"
+    },
+    {
+      "title": "To Live Among You",
+      "level": 13,
+      "location": "Xen'drik ' Stormreach",
+      "edition": "5e",
+      "writer": "August Hahn",
+      "storyline": "Covenant of Light series"
+    },
+    {
+      "title": "To Spawn the Churning Discord",
+      "level": "Unknown",
+      "location": [
+        "The Eldeen Reaches",
+        "Lightning Rail"
+      ],
+      "edition": "5e",
+      "writer": "Unknown",
+      "storyline": "None"
+    },
+    {
+      "title": "Tomb of Tomes",
+      "level": 4,
+      "location": "Xen'drik ' Stormreach",
+      "edition": "5e",
+      "writer": "Shawn Merwin",
+      "storyline": "Crimson Codex series"
+    },
+    {
+      "title": "Torkka Island",
+      "level": "Unknown",
+      "location": "unknown",
+      "edition": "5e",
+      "writer": "John Stancil",
+      "storyline": "None"
+    },
+    {
+      "title": "Treachery on the Line",
+      "level": 3,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Jay Africa",
+      "storyline": "None"
+    },
+    {
+      "title": "A Trek in the Shadows",
+      "level": 3,
+      "location": "The Mournland",
+      "edition": "5e",
+      "writer": "Davide Quatrini",
+      "storyline": "None"
+    },
+    {
+      "title": "Tribe Obliterated",
+      "level": 3,
+      "location": "The Talenta Plains",
+      "edition": "5e",
+      "writer": "Christian Eichhorn",
+      "storyline": "None"
+    },
+    {
+      "title": "The Trouble with Pirates",
+      "level": 5,
+      "location": "Airship",
+      "edition": "5e",
+      "writer": "Brian Mackey",
+      "storyline": "Blackwheel Company series"
+    },
+    {
+      "title": "Trust No One",
+      "level": 2,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": [
+        "Keith Baker",
+        "Anthony Turco"
+      ],
+      "storyline": "Fear Reveals Truth series"
+    },
+    {
+      "title": "Turn of the Page",
+      "level": 6,
+      "location": "Airship",
+      "edition": "5e",
+      "writer": "Sean Fleming",
+      "storyline": "Blackwheel Company series"
+    },
+    {
+      "title": "The Twentieth Lash",
+      "level": 13,
+      "location": "Xen'drik",
+      "edition": "3e",
+      "writer": "Sean Fleming",
+      "storyline": "Blackwheel Company series"
+    },
+    {
+      "title": "Undead Dawn",
+      "level": 2,
+      "location": "Breland",
+      "edition": "5e",
+      "writer": "Tyler Leonhardt",
+      "storyline": "Tales of the Dark Lanterns series"
+    },
+    {
+      "title": "Under Siege",
+      "level": 1,
+      "location": "Breland - Salvation",
+      "edition": "5e",
+      "writer": "Bum Lee",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "The Unexpected Gate",
+      "level": 7,
+      "location": "Airship",
+      "edition": "3e",
+      "writer": "Stephen Radney-MacFarland",
+      "storyline": "Mark of Heroes series"
+    },
+    {
+      "title": "An Unforeseen Fate",
+      "level": "Any Level",
+      "location": "Khorvaire",
+      "edition": "5e",
+      "writer": [
+        "James Dodds",
+        "Andy Headley",
+        "Christian Zeuch",
+        "Andy Dempz",
+        "Brian Hendershot"
+      ],
+      "storyline": "None"
+    },
+    {
+      "title": "The Untouchables of Sharn",
+      "level": "Any Level",
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Marco Beccaria",
+      "storyline": "None"
+    },
+    {
+      "title": "Up in Silver Flames",
+      "level": 2,
+      "location": "Thrane",
+      "edition": "5e",
+      "writer": "Gregory Hallenbeck",
+      "storyline": "Momento Mori trilogy"
+    },
+    {
+      "title": "Utility Contract for Sharn",
+      "level": 1,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Thomas Boulton",
+      "storyline": "None"
+    },
+    {
+      "title": "The Valenar Pack",
+      "level": 1,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Alfredo Tarancon",
+      "storyline": "None"
+    },
+    {
+      "title": "Vanishing Corpses!",
+      "level": 6,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Christian Eichhorn",
+      "storyline": "None"
+    },
+    {
+      "title": "Vengeance in Graywall",
+      "level": 3,
+      "location": "Droaam",
+      "edition": "5e",
+      "writer": "Richard Gubitosi",
+      "storyline": "None"
+    },
+    {
+      "title": "Visions of Salvation",
+      "level": 3,
+      "location": "Breland - Salvation",
+      "edition": "5e",
+      "writer": "Fynn Headen",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "A Voice in the Crowd",
+      "level": 3,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Alan Patrick",
+      "storyline": "Possession is Nine-Tenths series"
+    },
+    {
+      "title": "Voice in the Machine",
+      "level": 2,
+      "location": "The Mournland",
+      "edition": "5e",
+      "writer": "Will Doyle",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "Voice of the Obsidian Idol",
+      "level": 1,
+      "location": "Aundair",
+      "edition": "5e",
+      "writer": "Dave Coulson",
+      "storyline": "None"
+    },
+    {
+      "title": "Voyage of the Golden Dragon",
+      "level": 7,
+      "location": [
+        "Airship",
+        "Ravenloft"
+      ],
+      "edition": "3e",
+      "writer": "Nicolas Logue",
+      "storyline": "None"
+    },
+    {
+      "title": "The Waiting Game",
+      "level": 12,
+      "location": "Aundair",
+      "edition": "5e",
+      "writer": "Nicolas Logue",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "Warforge Ziggurat",
+      "level": 3,
+      "location": "Breland - Salvation",
+      "edition": "5e",
+      "writer": "William the Scribe",
+      "storyline": "None"
+    },
+    {
+      "title": "Warforged or Warforged Unknown",
+      "level": "Unknown",
+      "location": "Thrane",
+      "edition": "5e",
+      "writer": "Bob Carnicom",
+      "storyline": "None"
+    },
+    {
+      "title": "The Warlock's Box",
+      "level": 5,
+      "location": "unknown",
+      "edition": "5e",
+      "writer": "Jennifer Hawkins",
+      "storyline": "None"
+    },
+    {
+      "title": "Weathering the Storm",
+      "level": 5,
+      "location": "The Lhazaar Principalities",
+      "edition": "5e",
+      "writer": "Tyler Leonhardt",
+      "storyline": "None"
+    },
+    {
+      "title": "Web of Spies",
+      "level": 0,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Unknown",
+      "storyline": "None"
+    },
+    {
+      "title": "The Weird Case of Zephyr Godefroy",
+      "level": 2,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Davide Quatrini",
+      "storyline": "None"
+    },
+    {
+      "title": "Welcome to Sharn",
+      "level": 1,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Jared Smith",
+      "storyline": "None"
+    },
+    {
+      "title": "Well of Woe 1: The Journey Begins",
+      "level": 1,
+      "location": "Xen'drik",
+      "edition": "3e",
+      "writer": "Greg Marks",
+      "storyline": "Xen'drik Expeditions series"
+    },
+    {
+      "title": "Well of Woe 2: Breaching Thelanis Wall",
+      "level": 1,
+      "location": "Xen'drik",
+      "edition": "3e",
+      "writer": "Chris Lindsay",
+      "storyline": "Xen'drik Expeditions series"
+    },
+    {
+      "title": "Well of Woe 3: The Flame Beneath the Well",
+      "level": 1,
+      "location": "Xen'drik",
+      "edition": "3e",
+      "writer": "Greg Marks",
+      "storyline": "Xen'drik Expeditions series"
+    },
+    {
+      "title": "What Awakens Below",
+      "level": 4,
+      "location": "The Talenta Plains",
+      "edition": "5e",
+      "writer": "DonewithDeserts",
+      "storyline": "None"
+    },
+    {
+      "title": "What Rough Beast",
+      "level": 6,
+      "location": "Xen'drik",
+      "edition": "3e",
+      "writer": "Greg Marks",
+      "storyline": "Cabal of Shadows series"
+    },
+    {
+      "title": "What's Past is Prologue",
+      "level": 0,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Alan Patrick",
+      "storyline": "Embers of the Last War series"
+    },
+    {
+      "title": "Wheel of Pain",
+      "level": 5,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Unknown",
+      "storyline": "None"
+    },
+    {
+      "title": "Where the Dead Wait",
+      "level": 5,
+      "location": "The Mournland",
+      "edition": "5e",
+      "writer": "James Introcaso",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "A Whisper in Your Mind",
+      "level": 7,
+      "location": "The Mournland",
+      "edition": "5e",
+      "writer": "Bruce Wood",
+      "storyline": "None"
+    },
+    {
+      "title": "Whispering Shadows",
+      "level": 7,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Paul Benfield",
+      "storyline": "None"
+    },
+    {
+      "title": "Whispers Behind the Door",
+      "level": 7,
+      "location": "unknown",
+      "edition": "5e",
+      "writer": "Greg Marks",
+      "storyline": "Cabal of Shadows series"
+    },
+    {
+      "title": "Whispers of the Vampire's Blade",
+      "level": 4,
+      "location": [
+        "Breland - Sharn",
+        "Thrane",
+        "Zilargo"
+      ],
+      "edition": "3e",
+      "writer": "David Noonan",
+      "storyline": "The Forgotten Forge series"
+    },
+    {
+      "title": "Wildnight on Juniper Street",
+      "level": "Any Level",
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Elven Tower",
+      "storyline": "None"
+    },
+    {
+      "title": "With His Dying Breath",
+      "level": 11,
+      "location": "Xen'drik",
+      "edition": "3e",
+      "writer": "Sean Fleming",
+      "storyline": "Cabal of Shadows series"
+    },
+    {
+      "title": "Wrongs and Punishment",
+      "level": 3,
+      "location": "Breland - Salvation",
+      "edition": "5e",
+      "writer": "Nicolas Carrillo-Santarelli",
+      "storyline": "Oracle of War series"
+    },
+    {
+      "title": "Zarit's Laboratories",
+      "level": 3,
+      "location": "The Mournland",
+      "edition": "5e",
+      "writer": "J. D. Hindsight",
+      "storyline": "None"
+    },
+    {
+      "title": "Zombie Commando",
+      "level": 3,
+      "location": "Karrnath",
+      "edition": "5e",
+      "writer": "Dimitri Zanella",
+      "storyline": "None"
+    },
+    {
+      "title": "Sharn Files: Secret of the stolen Beef Boranel",
+      "level": 7,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Kirill Asanov",
+      "storyline": "None"
+    },
+    {
+      "title": "Veil of the Mist",
+      "level": 5,
+      "location": "Lightning Rail",
+      "edition": "5e",
+      "writer": "",
+      "storyline": "None"
+    },
+    {
+      "title": "The Sinister Soirée",
+      "level": 4,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Ben Bauer",
+      "storyline": "None"
+    },
+    {
+      "title": "The Plague Artist",
+      "level": 8,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Ben Bauer",
+      "storyline": "None"
+    },
+    {
+      "title": "The Assassination of Finris ir'Finric",
+      "level": 6,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Ben Bauer",
+      "storyline": "None"
+    },
+    {
+      "title": "The Notorious Maddie Baddie's All-Rogue Gang",
+      "level": 5,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "J.F. Pereira",
+      "storyline": "None"
+    },
+    {
+      "title": "Echoes of Salvation: a Sharn Story",
+      "level": 5,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Kirill Asanov",
+      "storyline": "None"
+    },
+    {
+      "title": "Vault of the Dragonmarked - An Eberron Heist Aventure",
+      "level": 7,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "J.F. Pereira",
+      "storyline": "None"
+    },
+    {
+      "title": "The House That Cannith Built",
+      "level": 3,
+      "location": "The Mournland",
+      "edition": "5e",
+      "writer": "MulliganFlowers",
+      "storyline": "None"
+    },
+    {
+      "title": "Pilgrim Girl",
+      "level": 1,
+      "location": "Breland - Vathirond",
+      "edition": "5e",
+      "writer": "Stefan Tomaschitz",
+      "storyline": "None"
+    },
+    {
+      "title": "Secrets of the Crimson Monastery",
+      "level": 1,
+      "location": "Karrnath",
+      "edition": "5e",
+      "writer": [
+        "Diego Silva Lisboa",
+        "Leandro Zerbinatti de Oliveira"
+      ],
+      "storyline": "None"
+    },
+    {
+      "title": "No Time for the Wicked: Trapped on the Cyre 1313",
+      "level": 3,
+      "location": "Lightning Rail",
+      "edition": "5e",
+      "writer": [
+        "Ryan Loos",
+        "Grinning Portal Games"
+      ],
+      "storyline": "None"
+    },
+    {
+      "title": "The Devilforged of Kerkulin",
+      "level": 1,
+      "location": "Aundair",
+      "edition": "5e",
+      "writer": "Brian Hamilton",
+      "storyline": "Mark of Heroes"
+    },
+    {
+      "title": "The Lost Horror",
+      "level": 2,
+      "location": "Breland - Wroat",
+      "edition": "5e",
+      "writer": "Brian Hamilton",
+      "storyline": "Mark of Heroes"
+    },
+    {
+      "title": "The King's Forest Dreams",
+      "level": 3,
+      "location": "Breland - Wroat",
+      "edition": "5e",
+      "writer": "Brian Hamilton",
+      "storyline": "Mark of Heroes"
+    },
+    {
+      "title": "Shadows on the Thunder Sea",
+      "level": 4,
+      "location": "Breland - Wroat",
+      "edition": "5e",
+      "writer": "Brian Hamilton",
+      "storyline": "Mark of Heroes"
+    },
+    {
+      "title": "Into the Mines of Madness",
+      "level": 5,
+      "location": "Breland - Wroat",
+      "edition": "5e",
+      "writer": "Brian Hamilton",
+      "storyline": "Mark of Heroes"
+    },
+    {
+      "title": "EBERRON: Shadows of Sharn",
+      "level": 5,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Juan Francisco Pereira",
+      "storyline": "None"
+    },
+    {
+      "title": "Off The Books - Crime in Sharn",
+      "level": 1,
+      "location": "Breland - Sharn",
+      "edition": "5e",
+      "writer": "Chris Wilson",
+      "storyline": "None"
+    },
+    {
+      "title": "Eberron: Seeds of Strife",
+      "level": 5,
+      "location": "Droaam",
+      "edition": "5e",
+      "writer": "Dylan Ramsey",
+      "storyline": "None"
+    },
+    {
+      "title": "Came a Great Spider",
+      "level": 5,
+      "location": "Lhazaar Principalities",
+      "edition": "5e",
+      "writer": "D.L. Armstrong",
+      "storyline": "Grim Tidings"
+    },
+    {
+      "title": "Eberron: Seeds of Strife",
+      "level": 5,
+      "location": "Droaam",
+      "edition": "5e",
+      "writer": "Dylan Ramsey",
+      "storyline": "None"
+    }
+  ]
+}
