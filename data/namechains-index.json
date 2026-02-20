@@ -1,0 +1,25 @@
+{
+  "Five Nations": {
+    "aundair": "Aundair",
+    "breland": "Breland",
+    "cyre": "Cyre",
+    "karrnath": "Karrnath",
+    "thrane": "Thrane"
+  },
+  "Greater Khorvaire": {
+    "darguun": "Darguun",
+    "lhazaar principalities": "Lhazaar Principalities",
+    "mror holds": "Mror Holds",
+    "shadow marches": "Shadow Marches",
+    "talenta plains": "Talenta Plains"
+  },
+  "Beyond Khorvaire": {
+    "adar": "Adar",
+    "aerenal": "Aerenal",
+    "inspired": "Inspired",
+    "riedra": "Riedra",
+    "shedani": "Shedani (Xen'drik drow)",
+    "syrkarn": "Syrkarn",
+    "tashana tundra": "Tashana Tundra"
+  }
+}

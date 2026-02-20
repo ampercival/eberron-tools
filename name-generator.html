@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Eberron Name Generator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Spectral:wght@500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .result-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .name-card {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 8px;
+            padding: 1rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            transition: all 0.2s ease;
+        }
+
+        .name-card:hover {
+            transform: translateY(-2px);
+            background: rgba(255, 255, 255, 0.08);
+            border-color: var(--accent);
+        }
+
+        .name-value {
+            font-family: 'Spectral', serif;
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: var(--text-primary);
+        }
+
+        .settings-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .toggle-field {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            margin-top: 1.8rem;
+            /* Align with inputs */
+        }
+
+        .toggle-field input[type="checkbox"] {
+            width: 1.2rem;
+            height: 1.2rem;
+            accent-color: var(--accent);
+        }
+
+        .toggle-field label {
+            margin: 0;
+            font-weight: 400;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body class="page page--generator">
+    <div class="app">
+        <div class="app__background" aria-hidden="true"></div>
+
+        <nav class="site-nav" aria-label="Eberron tools navigation">
+            <a class="site-nav__brand" href="index.html">Eberron Tools</a>
+            <div class="site-nav__links">
+                <a class="site-nav__link" href="lightning-rail.html">Lightning Rail Planner</a>
+                <a class="site-nav__link" href="adventures.html">Adventure Index</a>
+                <a class="site-nav__link" href="point-buy.html">Point Buy Generator</a>
+            </div>
+        </nav>
+
+        <header class="hero">
+            <div class="hero__eyebrow">Identity Forge</div>
+            <h1 class="hero__title">Eberron Name Generator</h1>
+            <p class="hero__subtitle">Forge authentic names for characters from across Khorvaire.
+                Select an origin and generate single names or full identities instantly.</p>
+            <div class="hero__badges">
+                <span class="badge">Cultural Algorithms</span>
+                <span class="badge">Phonetic Logic</span>
+                <span class="badge">Mass Generation</span>
+            </div>
+        </header>
+
+        <main class="layout">
+            <section class="panel panel--form" aria-labelledby="config-heading">
+                <div class="panel__header">
+                    <h2 id="config-heading">Configuration</h2>
+                    <p>Select cultural origin and generation settings.</p>
+                </div>
+                <form id="generator-form" class="form">
+                    <div class="settings-grid">
+                        <div class="form__field">
+                            <label for="origin-select">Cultural Origin</label>
+                            <div class="select">
+                                <select id="origin-select" name="origin" aria-label="Select Cultural Origin">
+                                    <option value="" disabled selected>Loading origins...</option>
+                                </select>
+                                <div class="select__icon"></div>
+                            </div>
+                        </div>
+
+                        <div class="form__field">
+                            <label for="name-count">Quantity</label>
+                            <input type="number" id="name-count" name="count" value="10" min="1" max="50" class="input">
+                        </div>
+
+                        <div class="toggle-field">
+                            <input type="checkbox" id="generate-pairs" name="pairs">
+                            <label for="generate-pairs">Generate First & Last Names</label>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="button">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M19.428 15.428a2 2 0 00-1.022-.547l-2.384-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
+                        </svg>
+                        <span>Generate Names</span>
+                    </button>
+                </form>
+            </section>
+
+            <section class="panel panel--results" aria-labelledby="results-heading" aria-live="polite">
+                <div class="panel__header">
+                    <h2 id="results-heading">Generated Identities</h2>
+                    <p id="results-count">Ready to forge.</p>
+                </div>
+                <div id="results-container" class="result">
+                    <div class="empty-state">
+                        <h3>Awaiting Input</h3>
+                        <p>Configure and click generate to create names.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="js/name-generator.js" defer></script>
+</body>
+
+</html>
